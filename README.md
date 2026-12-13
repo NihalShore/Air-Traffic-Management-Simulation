@@ -1,6 +1,7 @@
 # Air Traffic Management Simulation
 
 A Python simulation focused on the three things that actually matter for basic ATM research:
+Needs more improvement- contribution avail
 
 1. **4D trajectory modeling** — position + altitude + time, with wind affecting the ground track  
 2. **Conflict detection & resolution** — CPA-based detection + simple ATC-style manoeuvres  
